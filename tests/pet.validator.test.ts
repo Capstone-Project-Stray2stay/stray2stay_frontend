@@ -17,7 +17,7 @@ const validPet = {
         state: "Bangkok",
         district: "Pathum Wan",
         subDistrict: "Lumphini",
-        street: "",
+        street: "Soi Ruam Rudee 2",
         lat: null,
         long: null,
     },
